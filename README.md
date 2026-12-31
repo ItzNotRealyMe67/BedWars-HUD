@@ -11,7 +11,7 @@ A client-side Minecraft HUD that keeps your BedWars resources visible while you 
 - Horizontal and vertical layouts
 - Adjustable position and scale
 - Individual resource visibility and a HUD toggle
-- OneConfig integration on supported builds
+- OneConfig integration
 
 ## Compatibility
 
@@ -19,7 +19,6 @@ A client-side Minecraft HUD that keeps your BedWars resources visible while you 
 | --- | --- | --- |
 | Forge | 1.8.9 | OneConfig |
 | Fabric | 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 | OneConfig |
-| Forge | 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 | Built-in settings |
 
 Choose the build matching both your Minecraft version and loader. This mod runs on the client.
 
@@ -32,21 +31,18 @@ Choose the build matching both your Minecraft version and loader. This mod runs 
 
 ## Customization
 
-On Fabric and Forge 1.8.9, open OneConfig and use the HUD editor to position and scale the display. Forge 1.8.9 also provides /bedwarshud to open its settings.
-
-On modern Forge, open **Mods → BedWars HUD → Config**. These builds use a built-in settings screen and do not require OneConfig.
+Open OneConfig and use the HUD editor to position and scale the display. Forge 1.8.9 also provides /bedwarshud to open its settings.
 
 ## Source layout
 
 - fabric/ — Fabric multi-version Gradle project
-- forge/legacy-1.8.9/ — Legacy Forge and OneConfig project
-- forge/modern/<version>/ — Independent modern Forge projects
+- forge/legacy-1.8.9/ — Forge 1.8.9 and OneConfig project
 
 ## Building
 
-Use the included Gradle wrapper. Fabric and modern Forge 1.21.11 require JDK 21. The 26.x projects require JDK 25. Legacy Forge uses a Java 8 toolchain and a compatible Gradle runtime.
+Use the included Gradle wrapper. Fabric 1.21.11 requires JDK 21. Fabric 26.x projects require JDK 25. Legacy Forge uses a Java 8 toolchain and a compatible Gradle runtime.
 
-From fabric/ on Windows run ./gradlew.bat :26.4.1:build. For an independent Forge project, open its directory and run ./gradlew.bat build. Outputs are placed in build/libs/ for each project.
+From fabric/ on Windows run ./gradlew.bat :26.4.1:build. For Forge 1.8.9, open its project directory and run ./gradlew.bat build.
 
 ## Feedback
 
