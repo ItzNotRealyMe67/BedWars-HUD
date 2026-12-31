@@ -57,3 +57,5 @@ Thanks to [Polyfrost](https://polyfrost.org/) for OneConfig and its mod developm
 ## Future updates
 
 More features and customization options are being planned. Suggestions are welcome.
+
+NOTE: THIS MOD IS UNDER REVEIW ON MODRINTH AND IS NOT PUBLISHED YET.
