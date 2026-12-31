@@ -31,7 +31,7 @@ Choose the build matching both your Minecraft version and loader. This mod runs 
 
 ## Customization
 
-Open OneConfig and use the HUD editor to position and scale the display. Forge 1.8.9 also provides /bedwarshud to open its settings.
+Open OneConfig and use the HUD editor to position and scale the display.
 
 ## Source layout
 
