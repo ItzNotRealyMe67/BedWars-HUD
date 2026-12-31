@@ -35,6 +35,8 @@ Open OneConfig and use the HUD editor to position and scale the display. Forge 1
 
 ## Source layout
 
+Download and extract the [source archive](BedWarsHUD-source-Fabric-Forge-1.8.9.zip) to access the projects below.
+
 - fabric/ — Fabric multi-version Gradle project
 - forge/legacy-1.8.9/ — Forge 1.8.9 and OneConfig project
 
